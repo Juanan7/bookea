@@ -1,18 +1,81 @@
-# .NET
+# ============================================================
+# .NET / C#
+# ============================================================
 bin/
 obj/
 *.user
 *.suo
+*.userosscache
+*.sln.docstates
 .vs/
-*.local
-appsettings.Development.json
+[Dd]ebug/
+[Rr]elease/
+[Pp]ublish/
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+*.log
+*.ncrunchproject
+*.ncrunchsolution
+.nuget/
+packages/
+!packages/build/
+*.nupkg
+*.snupkg
 
-# Frontend
+# Secrets / environment
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+*.env
+.env
+.env.*
+secrets.json
+
+# Dev certificates
+*.pfx
+*.pem
+*.cer
+
+# ============================================================
+# Angular / Node
+# ============================================================
 Bookea.Frontend/node_modules/
 Bookea.Frontend/dist/
 Bookea.Frontend/.angular/
 Bookea.Frontend/yarn-error.log
+Bookea.Frontend/npm-debug.log*
 
+# ============================================================
+# IDEs
+# ============================================================
+.idea/
+*.iml
+*.iws
+*.ipr
+.fleet/
+# VSCode — excluimos configuración personal, dejamos extensiones recomendadas
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/*.code-workspace
+# (se mantiene .vscode/extensions.json si existe)
+
+# ============================================================
+# Claude Code
+# ============================================================
+.claude/
+
+# ============================================================
 # OS
+# ============================================================
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
 Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
