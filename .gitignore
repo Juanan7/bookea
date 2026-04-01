@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.local
+appsettings.Development.json
+
+# Frontend
+Bookea.Frontend/node_modules/
+Bookea.Frontend/dist/
+Bookea.Frontend/.angular/
+Bookea.Frontend/yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,70 @@
+<div class="container py-4">
+  <h1 class="mb-4" i18n="@@stats.title">Reading Statistics</h1>
+
+  <app-spinner [visible]="loading" />
+
+  @if (!loading && stats) {
+    <div class="row g-3 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <div class="display-5 fw-bold text-primary">{{ stats.totalBooksRead }}</div>
+            <small class="text-muted" i18n="@@stats.totalBooks">Total books</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <div class="display-5 fw-bold text-success">{{ stats.booksThisYear }}</div>
+            <small class="text-muted" i18n="@@stats.thisYear">This year</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <div class="display-5 fw-bold text-warning">{{ stats.averageRating | number:'1.1-1' }}</div>
+            <small class="text-muted" i18n="@@stats.avgRating">Avg. rating</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card text-center h-100">
+          <div class="card-body">
+            <div class="display-5 fw-bold text-info">{{ stats.currentStreak }}</div>
+            <small class="text-muted" i18n="@@stats.streak">Day streak</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    @if (byGenre.length > 0) {
+      <div class="card mb-4">
+        <div class="card-header" i18n="@@stats.topGenres">Top genres</div>
+        <ul class="list-group list-group-flush">
+          @for (g of byGenre; track g.genre) {
+            <li class="list-group-item d-flex justify-content-between">
+              <span>{{ g.genre }}</span>
+              <span class="badge bg-primary">{{ g.count }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+
+    @if (byYear.length > 0) {
+      <div class="card">
+        <div class="card-header" i18n="@@stats.byYear">Books per year</div>
+        <ul class="list-group list-group-flush">
+          @for (y of byYear; track y.year) {
+            <li class="list-group-item d-flex justify-content-between">
+              <span>{{ y.year }}</span>
+              <span class="badge bg-secondary">{{ y.count }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+  }
+</div>

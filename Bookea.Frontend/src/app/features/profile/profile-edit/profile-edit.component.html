@@ -1,0 +1,41 @@
+<div class="container py-4">
+  <h1 class="mb-4" i18n="@@profile.edit">Edit profile</h1>
+
+  <app-spinner [visible]="loading" />
+
+  @if (!loading) {
+    <div class="row">
+      <div class="col-12 col-md-6">
+        <form (ngSubmit)="submit()">
+          <div class="mb-3">
+            <label class="form-label" for="displayName" i18n="@@auth.displayName">Display name</label>
+            <input id="displayName" type="text" class="form-control" [(ngModel)]="model.displayName" name="displayName">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="bio" i18n="@@profile.bio">Bio</label>
+            <textarea id="bio" class="form-control" rows="3" [(ngModel)]="model.bio" name="bio"></textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="avatarUrl" i18n="@@profile.avatarUrl">Avatar URL</label>
+            <input id="avatarUrl" type="url" class="form-control" [(ngModel)]="model.avatarUrl" name="avatarUrl">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="favoriteGenres" i18n="@@profile.favoriteGenres">Favorite genres</label>
+            <input id="favoriteGenres" type="text" class="form-control" [(ngModel)]="model.favoriteGenres" name="favoriteGenres"
+                   placeholder="e.g. Fantasy, Sci-Fi, Mystery">
+          </div>
+
+          <button type="submit" class="btn btn-primary" [disabled]="submitting">
+            @if (submitting) {
+              <span class="spinner-border spinner-border-sm me-1"></span>
+            }
+            <ng-container i18n="@@common.save">Save</ng-container>
+          </button>
+        </form>
+      </div>
+    </div>
+  }
+</div>

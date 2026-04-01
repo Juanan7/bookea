@@ -1,0 +1,68 @@
+<div class="container py-4">
+  <app-spinner [visible]="loading" />
+
+  @if (book && !loading) {
+    <div class="row g-4">
+      <!-- Cover -->
+      <div class="col-md-3 text-center">
+        <img [src]="book.thumbnailUrl || 'assets/images/no-cover.png'"
+             [alt]="book.title" class="img-fluid rounded shadow" style="max-height:350px">
+
+        @if (auth.isAuthenticated()) {
+          <div class="dropdown mt-3">
+            <button class="btn btn-primary w-100 dropdown-toggle" data-bs-toggle="dropdown"
+                    i18n="@@bookDetail.addToList">Add to my list</button>
+            <ul class="dropdown-menu w-100">
+              <li><button class="dropdown-item" (click)="addToList(ReadingStatus.WantToRead)"
+                          i18n="@@status.wantToRead">Want to read</button></li>
+              <li><button class="dropdown-item" (click)="addToList(ReadingStatus.CurrentlyReading)"
+                          i18n="@@status.currentlyReading">Currently reading</button></li>
+              <li><button class="dropdown-item" (click)="addToList(ReadingStatus.Read)"
+                          i18n="@@status.read">Read</button></li>
+            </ul>
+          </div>
+        }
+      </div>
+
+      <!-- Info -->
+      <div class="col-md-9">
+        <h1 class="h2 mb-1">{{ book.title }}</h1>
+        @if (book.subtitle) { <p class="text-muted fs-5">{{ book.subtitle }}</p> }
+        <p class="mb-1"><strong i18n="@@bookDetail.authors">Authors:</strong> {{ getAuthors() }}</p>
+        @if (book.publisher) {
+          <p class="mb-1 text-muted small">{{ book.publisher }}
+            @if (book.publishedDate) { · {{ book.publishedDate }} }
+          </p>
+        }
+        @if (book.pageCount) {
+          <p class="mb-1 text-muted small" i18n="@@bookDetail.pages">{{ book.pageCount }} pages</p>
+        }
+        @if (book.averageRating) {
+          <div class="d-flex align-items-center gap-2 my-2">
+            <app-rating-stars [value]="book.averageRating" [readonly]="true" />
+            <span class="text-muted">{{ book.averageRating | number:'1.1-1' }} ({{ book.ratingsCount }})</span>
+          </div>
+        }
+        @if (book.description) {
+          <div class="mt-3">
+            <p [class.text-clamp]="!descriptionExpanded">
+              {{ descriptionExpanded ? book.description : (book.description | truncate:300) }}
+            </p>
+            @if (book.description.length > 300) {
+              <button class="btn btn-link p-0" (click)="descriptionExpanded = !descriptionExpanded">
+                {{ descriptionExpanded ? 'Show less' : 'Show more' }}
+              </button>
+            }
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Reviews -->
+    <hr class="my-4">
+    <h3 i18n="@@bookDetail.reviews">Reviews</h3>
+    @if (reviews) {
+      <app-review-list [reviews]="reviews.items" [bookId]="book.id" />
+    }
+  }
+</div>

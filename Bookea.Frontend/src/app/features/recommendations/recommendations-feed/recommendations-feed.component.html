@@ -1,0 +1,35 @@
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 i18n="@@recommendations.title">Recommended for you</h1>
+    <button class="btn btn-outline-primary" (click)="refresh()" [disabled]="refreshing">
+      @if (refreshing) {
+        <span class="spinner-border spinner-border-sm me-1"></span>
+      }
+      <ng-container i18n="@@recommendations.refresh">Refresh</ng-container>
+    </button>
+  </div>
+
+  <app-spinner [visible]="loading" />
+
+  @if (!loading) {
+    @if (recommendations.length === 0) {
+      <div class="text-center py-5 text-muted">
+        <p i18n="@@recommendations.empty">No recommendations yet. Read more books to get personalized suggestions!</p>
+        <button class="btn btn-primary" (click)="refresh()" i18n="@@recommendations.generate">Generate recommendations</button>
+      </div>
+    } @else {
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+        @for (rec of recommendations; track rec.id) {
+          <div class="col">
+            @if (rec.book) {
+              <app-book-card [book]="rec.book" />
+            }
+            @if (rec.reason) {
+              <small class="text-muted d-block mt-1 px-1">{{ rec.reason }}</small>
+            }
+          </div>
+        }
+      </div>
+    }
+  }
+</div>

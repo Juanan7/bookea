@@ -1,0 +1,44 @@
+<div class="container py-4">
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-8">
+      <h1 class="mb-3" i18n="@@books.search.title">Discover Books</h1>
+      <div class="input-group input-group-lg">
+        <span class="input-group-text"><i class="bi bi-search"></i>🔍</span>
+        <input type="search" class="form-control" [formControl]="searchControl"
+               placeholder="Search by title, author..." i18n-placeholder="@@books.search.placeholder">
+      </div>
+    </div>
+  </div>
+
+  <app-spinner [visible]="loading" />
+
+  @if (result && !loading) {
+    <div class="row mb-3">
+      <div class="col">
+        <p class="text-muted" i18n="@@books.search.results">
+          {{ result.totalCount }} results found
+        </p>
+      </div>
+    </div>
+
+    <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+      @for (book of result.items; track book.id) {
+        <div class="col">
+          <app-book-card [book]="book" (addToList)="onAddToList($event)" />
+        </div>
+      }
+    </div>
+
+    <div class="mt-4">
+      <app-pagination [currentPage]="currentPage"
+                      [totalPages]="result.totalPages"
+                      (pageChange)="onPageChange($event)" />
+    </div>
+  }
+
+  @if (!result && !loading) {
+    <div class="text-center py-5 text-muted">
+      <p class="fs-5" i18n="@@books.search.empty">Start typing to search for books</p>
+    </div>
+  }
+</div>

@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" target-language="es" datatype="plaintext" original="ng2.template">
+    <body>
+      <!-- Auth -->
+      <trans-unit id="auth.login" datatype="html">
+        <source>Sign in</source>
+        <target>Iniciar sesión</target>
+      </trans-unit>
+      <trans-unit id="auth.register" datatype="html">
+        <source>Create account</source>
+        <target>Crear cuenta</target>
+      </trans-unit>
+      <trans-unit id="auth.email" datatype="html">
+        <source>Email</source>
+        <target>Correo electrónico</target>
+      </trans-unit>
+      <trans-unit id="auth.password" datatype="html">
+        <source>Password</source>
+        <target>Contraseña</target>
+      </trans-unit>
+      <trans-unit id="auth.confirmPassword" datatype="html">
+        <source>Confirm password</source>
+        <target>Confirmar contraseña</target>
+      </trans-unit>
+      <trans-unit id="auth.displayName" datatype="html">
+        <source>Display name</source>
+        <target>Nombre visible</target>
+      </trans-unit>
+      <trans-unit id="auth.userName" datatype="html">
+        <source>Username</source>
+        <target>Nombre de usuario</target>
+      </trans-unit>
+      <trans-unit id="auth.noAccount" datatype="html">
+        <source>Don't have an account?</source>
+        <target>¿No tienes cuenta?</target>
+      </trans-unit>
+      <trans-unit id="auth.hasAccount" datatype="html">
+        <source>Already have an account?</source>
+        <target>¿Ya tienes cuenta?</target>
+      </trans-unit>
+      <trans-unit id="auth.loginError" datatype="html">
+        <source>Invalid email or password.</source>
+        <target>Email o contraseña incorrectos.</target>
+      </trans-unit>
+      <trans-unit id="auth.registerError" datatype="html">
+        <source>Registration failed. Please try again.</source>
+        <target>El registro falló. Por favor, inténtalo de nuevo.</target>
+      </trans-unit>
+      <trans-unit id="auth.passwordMismatch" datatype="html">
+        <source>Passwords do not match.</source>
+        <target>Las contraseñas no coinciden.</target>
+      </trans-unit>
+
+      <!-- Navigation -->
+      <trans-unit id="nav.books" datatype="html">
+        <source>Books</source>
+        <target>Libros</target>
+      </trans-unit>
+      <trans-unit id="nav.myBooks" datatype="html">
+        <source>My Books</source>
+        <target>Mis Libros</target>
+      </trans-unit>
+      <trans-unit id="nav.challenges" datatype="html">
+        <source>Challenges</source>
+        <target>Retos</target>
+      </trans-unit>
+      <trans-unit id="nav.stats" datatype="html">
+        <source>Stats</source>
+        <target>Estadísticas</target>
+      </trans-unit>
+      <trans-unit id="nav.recommendations" datatype="html">
+        <source>Recommendations</source>
+        <target>Recomendaciones</target>
+      </trans-unit>
+      <trans-unit id="nav.badges" datatype="html">
+        <source>Badges</source>
+        <target>Logros</target>
+      </trans-unit>
+      <trans-unit id="nav.profile" datatype="html">
+        <source>Profile</source>
+        <target>Perfil</target>
+      </trans-unit>
+      <trans-unit id="nav.logout" datatype="html">
+        <source>Logout</source>
+        <target>Cerrar sesión</target>
+      </trans-unit>
+      <trans-unit id="nav.signIn" datatype="html">
+        <source>Sign in</source>
+        <target>Iniciar sesión</target>
+      </trans-unit>
+
+      <!-- Books -->
+      <trans-unit id="books.search" datatype="html">
+        <source>Search books...</source>
+        <target>Buscar libros...</target>
+      </trans-unit>
+      <trans-unit id="books.noResults" datatype="html">
+        <source>No books found.</source>
+        <target>No se encontraron libros.</target>
+      </trans-unit>
+      <trans-unit id="books.trending" datatype="html">
+        <source>Trending</source>
+        <target>Tendencias</target>
+      </trans-unit>
+      <trans-unit id="books.addToList" datatype="html">
+        <source>Add to list</source>
+        <target>Añadir a lista</target>
+      </trans-unit>
+
+      <!-- Reading status -->
+      <trans-unit id="status.currentlyReading" datatype="html">
+        <source>Currently reading</source>
+        <target>Leyendo actualmente</target>
+      </trans-unit>
+      <trans-unit id="status.wantToRead" datatype="html">
+        <source>Want to read</source>
+        <target>Quiero leer</target>
+      </trans-unit>
+      <trans-unit id="status.read" datatype="html">
+        <source>Read</source>
+        <target>Leído</target>
+      </trans-unit>
+
+      <!-- My Books -->
+      <trans-unit id="myBooks.title" datatype="html">
+        <source>My Books</source>
+        <target>Mis Libros</target>
+      </trans-unit>
+      <trans-unit id="myBooks.empty" datatype="html">
+        <source>No books in this list yet.</source>
+        <target>Aún no hay libros en esta lista.</target>
+      </trans-unit>
+      <trans-unit id="myBooks.added" datatype="html">
+        <source>Book added to your list.</source>
+        <target>Libro añadido a tu lista.</target>
+      </trans-unit>
+      <trans-unit id="myBooks.addError" datatype="html">
+        <source>Could not add book.</source>
+        <target>No se pudo añadir el libro.</target>
+      </trans-unit>
+
+      <!-- Reviews -->
+      <trans-unit id="reviews.empty" datatype="html">
+        <source>No reviews yet. Be the first to review!</source>
+        <target>Aún no hay reseñas. ¡Sé el primero en reseñar!</target>
+      </trans-unit>
+      <trans-unit id="reviews.rating" datatype="html">
+        <source>Rating</source>
+        <target>Valoración</target>
+      </trans-unit>
+      <trans-unit id="reviews.body" datatype="html">
+        <source>Review (optional)</source>
+        <target>Reseña (opcional)</target>
+      </trans-unit>
+      <trans-unit id="reviews.spoiler" datatype="html">
+        <source>Contains spoilers</source>
+        <target>Contiene spoilers</target>
+      </trans-unit>
+      <trans-unit id="reviews.spoilerWarning" datatype="html">
+        <source>⚠ Contains spoilers</source>
+        <target>⚠ Contiene spoilers</target>
+      </trans-unit>
+      <trans-unit id="reviews.saved" datatype="html">
+        <source>Review saved.</source>
+        <target>Reseña guardada.</target>
+      </trans-unit>
+      <trans-unit id="reviews.saveError" datatype="html">
+        <source>Could not save review.</source>
+        <target>No se pudo guardar la reseña.</target>
+      </trans-unit>
+      <trans-unit id="reviews.likeError" datatype="html">
+        <source>Could not update like.</source>
+        <target>No se pudo actualizar el me gusta.</target>
+      </trans-unit>
+      <trans-unit id="reviews.ratingRequired" datatype="html">
+        <source>Please select a rating.</source>
+        <target>Por favor selecciona una valoración.</target>
+      </trans-unit>
+
+      <!-- Profile -->
+      <trans-unit id="profile.followers" datatype="html">
+        <source>Followers</source>
+        <target>Seguidores</target>
+      </trans-unit>
+      <trans-unit id="profile.following" datatype="html">
+        <source>Following</source>
+        <target>Siguiendo</target>
+      </trans-unit>
+      <trans-unit id="profile.follow" datatype="html">
+        <source>Follow</source>
+        <target>Seguir</target>
+      </trans-unit>
+      <trans-unit id="profile.unfollow" datatype="html">
+        <source>Unfollow</source>
+        <target>Dejar de seguir</target>
+      </trans-unit>
+      <trans-unit id="profile.edit" datatype="html">
+        <source>Edit profile</source>
+        <target>Editar perfil</target>
+      </trans-unit>
+      <trans-unit id="profile.bio" datatype="html">
+        <source>Bio</source>
+        <target>Biografía</target>
+      </trans-unit>
+      <trans-unit id="profile.avatarUrl" datatype="html">
+        <source>Avatar URL</source>
+        <target>URL del avatar</target>
+      </trans-unit>
+      <trans-unit id="profile.favoriteGenres" datatype="html">
+        <source>Favorite genres</source>
+        <target>Géneros favoritos</target>
+      </trans-unit>
+      <trans-unit id="profile.saved" datatype="html">
+        <source>Profile updated.</source>
+        <target>Perfil actualizado.</target>
+      </trans-unit>
+      <trans-unit id="profile.saveError" datatype="html">
+        <source>Could not update profile.</source>
+        <target>No se pudo actualizar el perfil.</target>
+      </trans-unit>
+      <trans-unit id="profile.followError" datatype="html">
+        <source>Could not update follow status.</source>
+        <target>No se pudo actualizar el estado de seguimiento.</target>
+      </trans-unit>
+
+      <!-- Challenges -->
+      <trans-unit id="challenges.title" datatype="html">
+        <source>Reading Challenges</source>
+        <target>Retos de lectura</target>
+      </trans-unit>
+      <trans-unit id="challenges.new" datatype="html">
+        <source>New challenge</source>
+        <target>Nuevo reto</target>
+      </trans-unit>
+      <trans-unit id="challenges.newTitle" datatype="html">
+        <source>Set a reading goal</source>
+        <target>Establece un objetivo de lectura</target>
+      </trans-unit>
+      <trans-unit id="challenges.year" datatype="html">
+        <source>Year</source>
+        <target>Año</target>
+      </trans-unit>
+      <trans-unit id="challenges.goal" datatype="html">
+        <source>Books goal</source>
+        <target>Objetivo de libros</target>
+      </trans-unit>
+      <trans-unit id="challenges.progress" datatype="html">
+        <source>books</source>
+        <target>libros</target>
+      </trans-unit>
+      <trans-unit id="challenges.empty" datatype="html">
+        <source>No reading challenges yet.</source>
+        <target>Aún no hay retos de lectura.</target>
+      </trans-unit>
+      <trans-unit id="challenges.saved" datatype="html">
+        <source>Challenge created.</source>
+        <target>Reto creado.</target>
+      </trans-unit>
+      <trans-unit id="challenges.saveError" datatype="html">
+        <source>Could not create challenge.</source>
+        <target>No se pudo crear el reto.</target>
+      </trans-unit>
+      <trans-unit id="challenges.deleted" datatype="html">
+        <source>Challenge removed.</source>
+        <target>Reto eliminado.</target>
+      </trans-unit>
+      <trans-unit id="challenges.deleteError" datatype="html">
+        <source>Could not remove challenge.</source>
+        <target>No se pudo eliminar el reto.</target>
+      </trans-unit>
+
+      <!-- Badges -->
+      <trans-unit id="badges.title" datatype="html">
+        <source>Badges</source>
+        <target>Logros</target>
+      </trans-unit>
+      <trans-unit id="badges.empty" datatype="html">
+        <source>No badges earned yet.</source>
+        <target>Aún no has ganado logros.</target>
+      </trans-unit>
+      <trans-unit id="badges.earned" datatype="html">
+        <source>Earned</source>
+        <target>Conseguido</target>
+      </trans-unit>
+
+      <!-- Recommendations -->
+      <trans-unit id="recommendations.title" datatype="html">
+        <source>Recommended for you</source>
+        <target>Recomendado para ti</target>
+      </trans-unit>
+      <trans-unit id="recommendations.refresh" datatype="html">
+        <source>Refresh</source>
+        <target>Actualizar</target>
+      </trans-unit>
+      <trans-unit id="recommendations.empty" datatype="html">
+        <source>No recommendations yet. Read more books to get personalized suggestions!</source>
+        <target>Aún no hay recomendaciones. ¡Lee más libros para obtener sugerencias personalizadas!</target>
+      </trans-unit>
+      <trans-unit id="recommendations.generate" datatype="html">
+        <source>Generate recommendations</source>
+        <target>Generar recomendaciones</target>
+      </trans-unit>
+      <trans-unit id="recommendations.refreshed" datatype="html">
+        <source>Recommendations updated.</source>
+        <target>Recomendaciones actualizadas.</target>
+      </trans-unit>
+      <trans-unit id="recommendations.refreshError" datatype="html">
+        <source>Could not refresh recommendations.</source>
+        <target>No se pudieron actualizar las recomendaciones.</target>
+      </trans-unit>
+
+      <!-- Stats -->
+      <trans-unit id="stats.title" datatype="html">
+        <source>Reading Statistics</source>
+        <target>Estadísticas de lectura</target>
+      </trans-unit>
+      <trans-unit id="stats.totalBooks" datatype="html">
+        <source>Total books</source>
+        <target>Total de libros</target>
+      </trans-unit>
+      <trans-unit id="stats.thisYear" datatype="html">
+        <source>This year</source>
+        <target>Este año</target>
+      </trans-unit>
+      <trans-unit id="stats.avgRating" datatype="html">
+        <source>Avg. rating</source>
+        <target>Valoración media</target>
+      </trans-unit>
+      <trans-unit id="stats.streak" datatype="html">
+        <source>Day streak</source>
+        <target>Racha de días</target>
+      </trans-unit>
+      <trans-unit id="stats.topGenres" datatype="html">
+        <source>Top genres</source>
+        <target>Géneros favoritos</target>
+      </trans-unit>
+      <trans-unit id="stats.byYear" datatype="html">
+        <source>Books per year</source>
+        <target>Libros por año</target>
+      </trans-unit>
+
+      <!-- Common -->
+      <trans-unit id="common.save" datatype="html">
+        <source>Save</source>
+        <target>Guardar</target>
+      </trans-unit>
+      <trans-unit id="common.cancel" datatype="html">
+        <source>Cancel</source>
+        <target>Cancelar</target>
+      </trans-unit>
+      <trans-unit id="common.delete" datatype="html">
+        <source>Delete</source>
+        <target>Eliminar</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

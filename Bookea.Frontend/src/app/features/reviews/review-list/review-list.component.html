@@ -1,0 +1,40 @@
+<div class="review-list">
+  @if (reviews.length === 0) {
+    <p class="text-muted text-center py-4" i18n="@@reviews.empty">No reviews yet. Be the first to review!</p>
+  }
+  @for (review of reviews; track review.id) {
+    <div class="card mb-3">
+      <div class="card-body">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <app-user-avatar [userId]="review.userId" [displayName]="review.displayName || review.userName || '?'" [avatarUrl]="review.avatarUrl" [size]="32" [showName]="false" />
+          <div>
+            <span class="fw-semibold">{{ review.displayName || review.userName }}</span>
+            <small class="text-muted ms-2">{{ review.createdAt | date:'mediumDate' }}</small>
+          </div>
+          <div class="ms-auto">
+            <app-rating-stars [value]="review.rating" [readonly]="true" />
+          </div>
+        </div>
+
+        @if (review.spoiler) {
+          <div class="alert alert-warning py-1 px-2 mb-2 small" i18n="@@reviews.spoilerWarning">
+            ⚠ Contains spoilers
+          </div>
+        }
+
+        @if (review.body) {
+          <p class="mb-2">{{ review.body }}</p>
+        }
+
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn btn-sm btn-outline-secondary"
+                  [class.active]="review.hasLiked"
+                  (click)="toggleLike(review)"
+                  [disabled]="!currentUserId || currentUserId === review.userId">
+            ♥ {{ review.likesCount }}
+          </button>
+        </div>
+      </div>
+    </div>
+  }
+</div>

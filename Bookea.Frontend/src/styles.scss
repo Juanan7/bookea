@@ -1,0 +1,52 @@
+// Bootstrap
+@use 'bootstrap/scss/bootstrap';
+
+// Custom variables
+:root {
+  --bookea-primary: #4a6fa5;
+  --bookea-secondary: #6c757d;
+  --bookea-accent: #e8a838;
+}
+
+// Book cover placeholder
+.book-cover-placeholder {
+  background: linear-gradient(135deg, var(--bookea-primary), #2c4a75);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+// Rating stars
+.rating-stars {
+  color: var(--bookea-accent);
+  cursor: pointer;
+
+  &.readonly {
+    cursor: default;
+  }
+
+  .star {
+    font-size: 1.2rem;
+    transition: color 0.1s;
+  }
+}
+
+// User avatar
+.user-avatar {
+  border-radius: 50%;
+  object-fit: cover;
+
+  &-initials {
+    border-radius: 50%;
+    background-color: var(--bookea-primary);
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+}

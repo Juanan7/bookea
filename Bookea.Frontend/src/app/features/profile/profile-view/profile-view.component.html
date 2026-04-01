@@ -1,0 +1,52 @@
+<div class="container py-4">
+  <app-spinner [visible]="loading" />
+
+  @if (!loading && profile) {
+    <div class="row">
+      <div class="col-12 col-md-3 text-center mb-4">
+        <app-user-avatar [userId]="profile.id"
+                         [displayName]="profile.displayName || profile.userName || '?'"
+                         [avatarUrl]="profile.avatarUrl" [size]="96" [showName]="false" />
+        <h2 class="mt-3">{{ profile.displayName || profile.userName }}</h2>
+        @if (profile.userName) {
+          <p class="text-muted">&#64;{{ profile.userName }}</p>
+        }
+
+        <div class="d-flex justify-content-center gap-4 mb-3">
+          <div>
+            <div class="fw-bold">{{ profile.followersCount ?? 0 }}</div>
+            <small class="text-muted" i18n="@@profile.followers">Followers</small>
+          </div>
+          <div>
+            <div class="fw-bold">{{ profile.followingCount ?? 0 }}</div>
+            <small class="text-muted" i18n="@@profile.following">Following</small>
+          </div>
+        </div>
+
+        @if (isOwnProfile) {
+          <a routerLink="/profile/edit" class="btn btn-outline-primary btn-sm" i18n="@@profile.edit">Edit profile</a>
+        } @else if (auth.currentUser) {
+          <button class="btn btn-sm" [class.btn-outline-primary]="!isFollowing" [class.btn-secondary]="isFollowing"
+                  (click)="toggleFollow()">
+            @if (isFollowing) {
+              <ng-container i18n="@@profile.unfollow">Unfollow</ng-container>
+            } @else {
+              <ng-container i18n="@@profile.follow">Follow</ng-container>
+            }
+          </button>
+        }
+      </div>
+
+      <div class="col-12 col-md-9">
+        @if (profile.bio) {
+          <p>{{ profile.bio }}</p>
+        }
+        @if (profile.favoriteGenres) {
+          <p class="text-muted">
+            <strong i18n="@@profile.favoriteGenres">Favorite genres:</strong> {{ profile.favoriteGenres }}
+          </p>
+        }
+      </div>
+    </div>
+  }
+</div>

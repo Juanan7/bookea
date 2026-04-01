@@ -1,0 +1,32 @@
+<div class="container py-4">
+  <h1 i18n="@@myBooks.title">My Books</h1>
+
+  <ul class="nav nav-tabs mb-4">
+    @for (tab of tabs; track tab.status) {
+      <li class="nav-item">
+        <button class="nav-link" [class.active]="activeTab === tab.status"
+                (click)="loadTab(tab.status)">
+          {{ tab.label }}
+        </button>
+      </li>
+    }
+  </ul>
+
+  <app-spinner [visible]="loading" />
+
+  @if (!loading) {
+    @if (books.length > 0) {
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+        @for (ub of books; track ub.id) {
+          <div class="col">
+            <app-reading-status-badge [status]="ub.status" />
+          </div>
+        }
+      </div>
+    } @else {
+      <div class="text-center py-5 text-muted">
+        <p i18n="@@myBooks.empty">No books in this list yet.</p>
+      </div>
+    }
+  }
+</div>

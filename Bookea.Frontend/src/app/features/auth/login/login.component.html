@@ -1,0 +1,31 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+      <h1 class="mb-4 text-center" i18n="@@auth.login">Sign in</h1>
+
+      <form (ngSubmit)="submit()">
+        <div class="mb-3">
+          <label class="form-label" for="email" i18n="@@auth.email">Email</label>
+          <input id="email" type="email" class="form-control" [(ngModel)]="model.email" name="email" required autocomplete="email">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label" for="password" i18n="@@auth.password">Password</label>
+          <input id="password" type="password" class="form-control" [(ngModel)]="model.password" name="password" required autocomplete="current-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100" [disabled]="submitting">
+          @if (submitting) {
+            <span class="spinner-border spinner-border-sm me-1"></span>
+          }
+          <ng-container i18n="@@auth.login">Sign in</ng-container>
+        </button>
+      </form>
+
+      <p class="text-center mt-3">
+        <ng-container i18n="@@auth.noAccount">Don't have an account?</ng-container>
+        <a routerLink="/auth/register" class="ms-1" i18n="@@auth.register">Sign up</a>
+      </p>
+    </div>
+  </div>
+</div>
